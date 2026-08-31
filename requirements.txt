@@ -1,0 +1,7 @@
+pillow>=10.0
+numpy>=1.26
+scipy>=1.11
+mediapipe>=0.10
+
+# Only needed for the Gemini path in dress_swap.py
+google-genai>=1.0
