@@ -4,15 +4,13 @@
 # Source photographs and anything derived from them.
 # These are identifiable people's ID photographs; this repository is public.
 Datasets/
-Sample/
+Datasets.zip
 outputs/
 Uniformed/
 *_Photo.jpg
 *_Photo.jpeg
 *_Photo.JPG
 
-# Segmentation weights (16 MB, downloaded on setup - see README)
-models/
 
 # Python
 __pycache__/
