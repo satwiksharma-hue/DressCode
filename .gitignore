@@ -5,12 +5,6 @@
 # These are identifiable people's ID photographs; this repository is public.
 Datasets/
 Datasets.zip
-outputs/
-Uniformed/
-*_Photo.jpg
-*_Photo.jpeg
-*_Photo.JPG
-
 
 # Python
 __pycache__/
